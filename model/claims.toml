@@ -1,0 +1,80 @@
+[[claim]]
+id = "UR-08"
+class = "UR"
+level = "proved"
+authority = "A-UNICODE-17"
+declaration = "UorLayer0.Admission.stage0a_refusal_precedence"
+test = "ur_08"
+statement = "Stage-0a Unicode 17.0.0 gate enforces deterministic refusal precedence across ranks 0..7."
+
+[[claim]]
+id = "SR-01"
+class = "SR"
+level = "proved"
+authority = "A-ASD-STE100"
+declaration = "UorLayer0.SteAdmission.closed_lexicon_sound"
+test = "sr_01"
+statement = "Every non-numeric token in an admitted tool.description under Ste1StrictV1 belongs to the pinned lexicon bundle."
+
+[[claim]]
+id = "SR-02"
+class = "SR"
+level = "proved"
+authority = "A-ASD-STE100"
+declaration = "UorLayer0.Lexicon.pos_disjoint_sound"
+test = "sr_02"
+statement = "Approved Noun and Verb stem sets in any admitted lexicon snapshot have an empty intersection."
+
+[[claim]]
+id = "SR-03"
+class = "SR"
+level = "proved"
+authority = "A-ASD-STE100"
+declaration = "UorLayer0.SteAdmission.kept_as_is_fails_closed"
+test = "sr_03"
+statement = "Any clause carrying an unresolved 'Kept as-is:' marker refuses with rank 9 (UnresolvedEscapeHatch) under Ste1StrictV1."
+
+[[claim]]
+id = "SR-04"
+class = "SR"
+level = "proved"
+authority = "A-ASD-STE100"
+declaration = "UorLayer0.SteAdmission.banned_contract_verb_refused"
+test = "sr_04"
+statement = "Ambiguous contract verbs (ensure, should, may, might, could, would, ought) refuse with rank 12 (BannedContractVerb)."
+
+[[claim]]
+id = "SR-05"
+class = "SR"
+level = "proved"
+authority = "A-ASD-STE100"
+declaration = "UorLayer0.SteAdmission.structural_bounds_enforced"
+test = "sr_05"
+statement = "Procedural clauses exceeding 20 words, descriptive clauses exceeding 25 words, or passive voice refuse with rank 13."
+
+[[claim]]
+id = "SR-06"
+class = "SR"
+level = "proved"
+authority = "A-UNICODE-17"
+declaration = "UorLayer0.SteAdmission.stage0a_precedes_stage0b"
+test = "sr_06"
+statement = "Total refusal precedence across Stage-0a (ranks 0..7) and Stage-0b (ranks 8..13) always selects the minimum rank."
+
+[[claim]]
+id = "SR-07"
+class = "SR"
+level = "proved"
+authority = "A-RFC8785-JCS"
+declaration = "UorLayer0.Surface.envelope_v2_binds_lexicon_kappa"
+test = "sr_07"
+statement = "SurfaceEnvelope v2 cryptographically binds admission_profile and lexicon_kappa inside kappa_manifest."
+
+[[claim]]
+id = "SR-08"
+class = "SR"
+level = "proved"
+authority = "A-PRISMPM-ARCH"
+declaration = "UorLayer0.Observability.stage0b_refusal_redacted"
+test = "sr_08"
+statement = "Stage-0b refusals and telemetry records contain only Redacted::Withheld free-text fields and closed ReasonCode ranks."

@@ -1,0 +1,24 @@
+[[authority]]
+id = "A-UNICODE-17"
+title = "The Unicode Standard, Version 17.0.0 (UAX #15 NFC & UCD Property Tables)"
+status = "some-true"
+
+[[authority]]
+id = "A-RFC8785-JCS"
+title = "RFC 8785: JSON Canonicalization Scheme (JCS)"
+status = "some-true"
+
+[[authority]]
+id = "A-ASD-STE100"
+title = "ASD-STE100 Simplified Technical English Specification (Issue 9) & UOR-STE1 Profile"
+status = "some-true"
+
+[[authority]]
+id = "A-INTOTO-DSSE-C2SP"
+title = "in-toto Attestation Framework v1.0, DSSE v1.0 PAE, and C2SP tlog-checkpoint"
+status = "some-true"
+
+[[authority]]
+id = "A-PRISMPM-ARCH"
+title = "PrismPM stdlib Foundation.{Arch,Sec,Qual} and Production.{Core,HostEffectSystem}"
+status = "some-true"

@@ -1,0 +1,14 @@
+[package]
+name = "uor-layer0-notary"
+version = "0.1.0"
+language = "1.2"
+module_prefix = "UorLayer0"
+license = "MIT OR Apache-2.0"
+
+[entrypoints]
+roots = [
+  "UorLayer0.System.systemModel",
+  "UorLayer0.System.layer0SystemReleaseReady",
+  "UorLayer0.SteAdmission.admitSurface",
+  "UorLayer0.NotaryCore.verifyReceiptOffline",
+]

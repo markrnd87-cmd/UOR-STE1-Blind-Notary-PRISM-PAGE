@@ -1,0 +1,6 @@
+{
+  "name": "UOR Layer-0 Blind Notary",
+  "description": "Unified Stage-0a Unicode 17.0.0 and Stage-0b STE1 lexical admission boundary with 4-link causal kappa-chain blind notarization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
